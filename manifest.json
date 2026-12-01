@@ -1,0 +1,15 @@
+{
+  "name": "Adventskalender für Yannick",
+  "short_name": "Advent",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1f3a2e",
+  "theme_color": "#1f3a2e",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
